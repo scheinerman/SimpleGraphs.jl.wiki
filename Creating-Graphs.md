@@ -11,6 +11,10 @@ set is `{1,2,...,n}` and whose adjacency matrix is `A`.
 + `StringGraph()` is equivalent to `SimpleGraph{String}()`. 
 + `StringGraph(file_name)` builds a graph from data in a file. 
 
+## Copying
+
+Use `H = deep_copy(G)` to make a new graph `H` identical to `G`.
+
 
 ## Adding/Deleting Vertices/Edges
 
