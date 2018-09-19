@@ -2,7 +2,7 @@
 
 Attached to every `SimpleGraph` is a data structure, called the *cache*, holding additional information about the graph. Typically, the cache holds the results of expensive operations, but also other items such as the name of the graph and its embedding. 
 
-Any modification to a graph will completely erase the contents of the cache (because the results of any calculation are no longer valid for this graph). The function `cache_clear(G)` will also clear the cache. 
+Any modification to a graph will completely erase the contents of its cache (because the results of any calculation are no longer valid for this graph). The function `cache_clear(G)` will also clear the cache. 
 
 Generally, the user will have no reason to access the cache directly, but it's simply a field in the `SimpleGraph` type. For example:
 ```julia 
