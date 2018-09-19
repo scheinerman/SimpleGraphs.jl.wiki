@@ -17,7 +17,7 @@ At the time of this writing, this Wiki will focus exclusively on undirected grap
 
 Function descriptions in this Wiki are terse. Use the Julia help function for more information. Type a `?` and then 
 the name of the function. For example:
-```julia
+```
 help?> adjacency
 search: adjacency
 
