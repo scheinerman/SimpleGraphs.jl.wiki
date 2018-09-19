@@ -19,5 +19,7 @@
 + `diam(G)`: diameter of `G`.
 + `eccentricity(G,v)`: maximum distance from `v` to another vertex.
 + `radius(G)`: minimum eccentricity.
++ `weiner_index(G)`: Weiner index.
++ `center(G)`: set of vertices with minimum eccentricities.
 
 
