@@ -1,9 +1,23 @@
 # Connectivity
 
-## Basics
+## Components
 
 + `is_connected(G)`: determine if the graph is connected.
 + `num_components(G)`: number of connected components.
 + `components(G)`: partition the vertex set of `G` into its connected components. Returns a `Partition` (see the `SimplePartitions` module).
 + `spanning_forest(G)`: returns a maximal spanning forest of the graph.
+
+## Distance
+
+**Note**: Distance functions give `Int` values and return `-1` (instead of infinity) in case vertices are in different components. So `diam(G)` returns `-1` if the graph is not connected.
+
++ `find_path(G,v,w)`: find a path between two vertices.
++ `dist(G,v,w)`: distance from between `v` and `w`. 
++ `dist(G,v)`: list of distances from `v` to other vertices.
++ `dist(G)`: dictionary `d` with `d[v,w]` giving the distance between the vertices.
++ `dist_matrix(G)`: matrix of vertex-vertex distances.
++ `diam(G)`: diameter of `G`.
++ `eccentricity(G,v)`: maximum distance from `v` to another vertex.
++ `radius(G)`: minimum eccentricity.
+
 
