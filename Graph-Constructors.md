@@ -27,6 +27,7 @@ The `SimpleGraph` module provides functions to create a wide variety of graphs.
 
 ## Combinatorial/Number Theory Graphs
 
++ `Petersen()`: Petersen's graph.
 + `Kneser(n,k)`: Kneser graph.
 + `Johnson(n,k)`: Johnson graph.
 + `Knight(n,m)`: Knight's move graph on `n`-by-`m` chess board.
