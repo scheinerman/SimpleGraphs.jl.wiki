@@ -7,3 +7,13 @@ a user will use `G = SimpleGraph{T}()` in which vertices are of type `T`. Two sp
 + `IntGraph()` is equivalent to `SimpleGraph{Int}()`. One may also have `G = IntGraph(n)` which will create a
 graph whose vertex set is `{1,2,...,n}` (with no edges).
 + `StringGraph()` is equivalent to `SimpleGraph{String}()`. 
+
+
+
+## Adding/deleting vertices/edges
+
++ `add!(G,v)` adds a vertex `v` to the graph.
++ `add!(G,v,w)` adds the edge `(v,w)` to the graph. 
++ `delete!(G,v)` deletes vertex `v` from the graph.
++ `delete!(G,v,w)` deletes the edge `(v,w)` from the graph.
+
