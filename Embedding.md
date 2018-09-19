@@ -8,4 +8,4 @@ A graph's embedding is part of the graph's data structure. See the **Cache** pag
 
 + `embed(G)` gives `G` the circular embedding.
 + `embed(G,method)` gives `G` an embedding using one of the following methods:
-++ `:circular`: vertices arranged in a circle.
+  + `:circular`: vertices arranged in a circle.
