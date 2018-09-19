@@ -5,37 +5,37 @@ The `SimpleGraph` module provides functions to create a wide variety of graphs.
 ## Complete Graphs
 
 + `Complete(n)`: complete graph with vertex set `{1,2,...,n}`.
-+ `Complete(n,m)`: complete bipartite graph
-+ `Complete([n1,n2,n3,...,nk])`: complete multipartite graph
++ `Complete(n,m)`: complete bipartite graph.
++ `Complete([n1,n2,n3,...,nk])`: complete multipartite graph.
 
 ## Common Graphs
 
 + `Path(n)`: path graph with vertices `{1,2,...,n}`. Also `Path(list)`.
 + `Cycle(n)`: cycle graph with vertices `{1,2,...,n}`.
 + `Wheel(n)`: wheel graph with `n` vertices.
-+ `Grid(n,m)`: `n`-by-`m` grid graph
++ `Grid(n,m)`: `n`-by-`m` grid graph.
 + `Cube(n)`: hypercube with `2^n` vertices.
 
 ## Geometric Graphs
 
-+ `Dodecahedron()`: 1-skeleton of a dodecahedron
-+ `Icosahedron()`: 1-skeleton of an icosahedron
-+ `Octahedron()`: 1-skeleton of an octahedron
-+ `Spindle()`: Moser's spindle graph
-+ `BuckyBall()`: molecular graph of Buckminsterfullerene (soccer ball)
++ `Dodecahedron()`: 1-skeleton of a dodecahedron.
++ `Icosahedron()`: 1-skeleton of an icosahedron.
++ `Octahedron()`: 1-skeleton of an octahedron.
++ `Spindle()`: Moser's spindle graph.
++ `BuckyBall()`: molecular graph of Buckminsterfullerene (soccer ball).
 
 ## Combinatorial/Number Theory Graphs
 
-+ `Kneser(n,k)`: Kneser graph
-+ `Johnson(n,k)`: Johnson graph
-+ `Knight(n,m)`: Knight's move graph on `n`-by-`m` chess board
++ `Kneser(n,k)`: Kneser graph.
++ `Johnson(n,k)`: Johnson graph.
++ `Knight(n,m)`: Knight's move graph on `n`-by-`m` chess board.
 + `Paley(p)`: Paley graph for primes congruent to 1 mod 4.
 
 
 
 ## Random Graphs
 
-+ `RandomGraph(n,p=0.5)`: Erdos-Renyi random graph
++ `RandomGraph(n,p=0.5)`: Erdos-Renyi random graph.
 + `RandomTree(n)`: random tree with `n` vertices.
 + `RandomRegular(n,d)`: random `d`-regular graph with `n` vertices.
 + `RandomSBM(...)`: random stochastic block model graph (various calling conventions).
@@ -44,7 +44,7 @@ The `SimpleGraph` module provides functions to create a wide variety of graphs.
 
 ## Other
 
-+ `Hoffman()`: Hoffman graph
-+ `HoffmanSingleton()`: Hoffman-Singleton graph
++ `Hoffman()`: Hoffman graph.
++ `HoffmanSingleton()`: Hoffman-Singleton graph.
 
 
