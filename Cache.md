@@ -6,7 +6,7 @@ Any modification to a graph will completely erase the contents of the cache (bec
 
 Generally, the user will have no reason to access the cache directly, but it's simply a field in the `SimpleGraph` type. For example:
 ```julia 
-ulia> G = Dodecahedron()
+julia> G = Dodecahedron()
 Dodecahedron graph (n=20, m=30)
 
 julia> diam(G)
@@ -20,4 +20,7 @@ Dict{Symbol,Any} with 4 entries:
   :num_components => 1
 ```
 
-**Note:** The `:components` entry in the cache is a `Partition`. It is nicely displayed because we previously invoked `using ShowSet`. 
+#### Notes
+
++ Computing a graph's diameter involves computing pairwise distances and connected components, hence these are saved in the cache. No `:diam` field is saved because the diameter is easily computed from the `:dist` dictionary.
++ The `:components` entry in the cache is a `Partition` (from our `SimplePartitions` module). It is nicely displayed because we previously invoked `using ShowSet`. 
