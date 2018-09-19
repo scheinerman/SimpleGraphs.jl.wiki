@@ -1,3 +1,0 @@
-* Home
-* Installation
-* Creating Graphs
