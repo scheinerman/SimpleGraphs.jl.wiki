@@ -9,3 +9,9 @@ A graph's embedding is part of the graph's data structure. See the **Cache** pag
 + `embed(G)` gives `G` the circular embedding.
 + `embed(G,method)` gives `G` an embedding using one of the following methods:
   + `:circular`: vertices arranged in a circle.
+  + `:random`: vertices placed at random locations.
+  + `:spring`: model edges as springs and vertices are repelling bodies.
+  + `:spectral`: coordinates based on eigenvectors for the 2nd and 3rd smallest eigenvalues.
+  + `:stress`: attempt to place vertices so their geometric distance matches their graph-theoretic distance.
+  + `:combined`: First do a `:spring` and then do a `:stress` embedding. Often gives attractive results.
+
