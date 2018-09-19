@@ -29,9 +29,12 @@ julia> name(G,"Fred")
 
 julia> G
 Fred (n=10, m=0)
+
+julia> name(G)
+"Fred"
 ```
 
-*Note*: If the graph is modified, then it's name is erased.
+**Note**: If the graph is modified, then it's name is erased.
 ```julia 
 julia> add!(G,1,2)
 true
