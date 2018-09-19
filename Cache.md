@@ -2,3 +2,22 @@
 
 Attached to every `SimpleGraph` is a data structure, called the *cache*, holding additional information about the graph. Typically, the cache holds the results of expensive operations, but also other items such as the name of the graph and its embedding. 
 
+Any modification to a graph will completely erase the contents of the cache (because the results of any calculation are no longer valid for this graph). The function `cache_clear(G)` will also clear the cache. 
+
+Generally, the user will have no reason to access the cache directly, but it's simply a field in the `SimpleGraph` type. For example:
+```julia 
+ulia> G = Dodecahedron()
+Dodecahedron graph (n=20, m=30)
+
+julia> diam(G)
+5
+
+julia> G.cache
+Dict{Symbol,Any} with 4 entries:
+  :components     => {{1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20}}
+  :name           => "Dodecahedron graph"
+  :dist           => Dict((6, 9)=>3,(18, 3)=>3,(15, 17)=>2,(13, 9)=>3,(8, 9)=>1,(9, 1)=>2,(17, 14)=>2,(16, 6)=>1,(16, 12)=>3,(16, 13)=>2…)
+  :num_components => 1
+```
+
+**Note:** The `:components` entry in the cache is a `Partition` and it is nicely displayed here because we previously invoked `using ShowSet`.
