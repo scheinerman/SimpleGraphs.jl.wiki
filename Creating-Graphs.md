@@ -8,9 +8,7 @@ a user will use `G = SimpleGraph{T}()` in which vertices are of type `T`. Two sp
 graph whose vertex set is `{1,2,...,n}` (with no edges).
 + `StringGraph()` is equivalent to `SimpleGraph{String}()`. 
 
-
-
-## Adding/deleting vertices/edges
+## Adding/Deleting Vertices/Edges
 
 + `add!(G,v)` adds a vertex `v` to the graph.
 + `add!(G,v,w)` adds the edge `(v,w)` to the graph. 
@@ -19,3 +17,26 @@ graph whose vertex set is `{1,2,...,n}` (with no edges).
 
 If `A` is an `n`-by-`n` symmetric, zero-one, hollow matrix, then `SimpleGraph(A)` creates a graph whose vertex 
 set is `{1,2,...,n}` and whose adjacency matrix is `A`.
+
+## Graph Name
+
+Optionally, a graph can be given a name using the `name` function:
+```julia
+julia> G = IntGraph(10)
+SimpleGraph{Int64} (n=10, m=0)
+
+julia> name(G,"Fred")
+
+julia> G
+Fred (n=10, m=0)
+```
+
+*Note*: If the graph is modified, then it's name is erased.
+```julia 
+julia> add!(G,1,2)
+true
+
+julia> G
+SimpleGraph{Int64} (n=10, m=1)
+```
+
