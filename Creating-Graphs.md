@@ -1,6 +1,6 @@
 # Creating Graphs
 
-## A blank slate
+## A Blank Slate
 
 Create a new graph with `G = SimpleGraph()`. The vertices of this graph may be any Julia type. More likely, 
 a user will use `G = SimpleGraph{T}()` in which vertices are of type `T`. Two special cases are provided:
