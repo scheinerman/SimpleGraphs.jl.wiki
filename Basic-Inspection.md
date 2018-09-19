@@ -9,6 +9,7 @@
 
 + `has(G,v)`: is `v` a vertex of `G`?
 + `has(G,v,w)`: is `(v,w)` an edge of `G`? 
++ `adjacency(G)`: the adjacency matrix of `G`.
 
 <hr>
 
