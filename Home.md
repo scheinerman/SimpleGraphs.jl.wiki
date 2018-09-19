@@ -12,3 +12,12 @@ The `SimpleGraphs` module defines two data types for working with graphs:
   direction, `(v,u)`. Loops are permitted.
 
 At the time of this writing, this Wiki will focus exclusively on undirected graphs.
+
+## Associated Modules
+
+Additional graph theory functionality are provided in the following modules (which require separate installation):
++ `DrawSimpleGraphs`: draw graphs on the screen using `Plots`.
++ `SimpleGraphAlgorithms`: additional graph algorithms that typically rely on [integer] linear programming.
++ `SimpleGraphRepresentations`: working with specialty classes of graphs such as permutation graphs, interval graphs, and so forth.
+
+
