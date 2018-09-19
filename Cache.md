@@ -20,4 +20,4 @@ Dict{Symbol,Any} with 4 entries:
   :num_components => 1
 ```
 
-**Note:** The `:components` entry in the cache is a `Partition` and it is nicely displayed here because we previously invoked `using ShowSet`.
+**Note:** The `:components` entry in the cache is a `Partition`. It is nicely displayed because we previously invoked `using ShowSet`. 
