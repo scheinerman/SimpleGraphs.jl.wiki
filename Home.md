@@ -13,11 +13,28 @@ The `SimpleGraphs` module defines two data types for working with graphs:
 
 At the time of this writing, this Wiki will focus exclusively on undirected graphs.
 
+## More Information
+
+Function descriptions in this Wiki are terse. Use the Julia help function for more information. Type a `?` and then 
+the name of the function. For example:
+```julia
+help?> adjacency
+search: adjacency
+
+  adjacency(G) returns the adjacency matrix of G.
+
+  Note: If the vertices can be sorted by sort, then the first row of the adjacency matrix correspons to the first vertex (in order) in G and so forth.
+  However, if the vertices are not sortable in this way, the mapping between vertices and rows/columns of the matrix is unpredictable.
+```
+
+
 ## Associated Modules
 
 Additional graph theory functionality are provided in the following modules (which require separate installation):
 + `DrawSimpleGraphs`: draw graphs on the screen using `Plots`.
 + `SimpleGraphAlgorithms`: additional graph algorithms that typically rely on [integer] linear programming.
 + `SimpleGraphRepresentations`: working with specialty classes of graphs such as permutation graphs, interval graphs, and so forth.
+
+Note that the `SimplePartitions` module is automatically included via the `REQUIRE` mechanism. 
 
 
