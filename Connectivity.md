@@ -22,4 +22,10 @@
 + `weiner_index(G)`: Weiner index.
 + `center(G)`: set of vertices with minimum eccentricities.
 
+## Bisection
+
++ `bisect(G,...)` partitions the vertex set using the eigenvector associated with the second smallest 
+eigenvalue of the graph's Laplacian matrix. Various options are available.
+
++ `cross_edges(G,A,B)` returns the set of edges with one end in `A` and the other in `B`.
 
