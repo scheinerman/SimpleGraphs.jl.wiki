@@ -1,4 +1,4 @@
-# `SimpleGraphs` 
+# `SimpleGraphs` User's Guide
 
 
 
