@@ -17,3 +17,5 @@ graph whose vertex set is `{1,2,...,n}` (with no edges).
 + `delete!(G,v)` deletes vertex `v` from the graph.
 + `delete!(G,v,w)` deletes the edge `(v,w)` from the graph.
 
+If `A` is an `n`-by-`n` symmetric, zero-one, hollow matrix, then `SimpleGraph(A)` creates a graph whose vertex 
+set is `{1,2,...,n}` and whose adjacency matrix is `A`.
