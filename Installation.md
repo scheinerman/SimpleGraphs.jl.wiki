@@ -6,3 +6,5 @@ The `SimpleGraphs` module is in Julia's METADATA registry so installation follow
 (v1.0) pkg> add SimpleGraphs
 ```
 Other modules will be added as needed. See the `REQUIRE` file for a list of direct dependencies.
+
+In a Julia session, type `using SimpleGraphs` to get started.
