@@ -14,4 +14,35 @@ A graph's embedding is part of the graph's data structure. See the **Cache** pag
   + `:spectral`: coordinates based on eigenvectors for the 2nd and 3rd smallest eigenvalues.
   + `:stress`: attempt to place vertices so their geometric distance matches their graph-theoretic distance.
   + `:combined`: First do a `:spring` and then do a `:stress` embedding. Often gives attractive results.
++ `embed(G,d)`: `d` is a dictionary mapping vertices to `[x,y]` vectors (one-dimensional arrays).
+
+## Modification Functions
+
++ `transform(G,A,b)`: modify the embedding by applying an affine function to the coordinates.
++ `recenter(G)`: moves the center of the embedding to the origin.
+
+The following functions affect how the graph is drawn in `DrawSimpleGraphs`:
+
++ `set_vertex_size(G,r)`: specify the radius of the circle we draw to represent a vertex (default is 6).
++ `get_vertex_size(G)`: returns the vertex drawing radius.
++ `set_line_color(G,color)`: specify the color for the vertex circles and edge line segments (default is "black").
++ `get_line_color(G)`: returns the line color.
++ `set_fill_color(G,color)`: specify the color that fills in the vertex circles (default is "white").
++ `get_fill_color(G)`: return the fill color.
+
+
+## Embedding Related Functions
+
++ `has_embedding(G)`: check if the graph has been given an embedding.
++ `remove_embedding(G)`: removed the graph's embedding from its internal data structure.
++ `getxy(G)`: return the dictionary mapping the vertices to `[x,y]` vectors. 
++ `edge_length(G,e)`: return the distance between the end points of edge `e`.
+
+## Output Functions
+
+These are marginally supported functions for output of the graph's embedding for use by other applications.
+
++ `graffle(G,file_name,radius)`: output a file to be opened by OmniGraffle.
++ `geogebra(G,file_name): output a Geogebra script file to draw this graph. 
+
 
