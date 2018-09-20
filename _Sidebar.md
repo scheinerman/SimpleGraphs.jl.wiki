@@ -1,6 +1,6 @@
 # Contents
 
-This table of contents is under development.
+This table of contents is under development. The items below should be links.
 
 * Home
 * Installation
