@@ -5,5 +5,6 @@
 + `greedy_color(G,vertex_list)`: greedily color the vertices in the order specified by `vertex_list`.
 + `random_greedy_color(G,reps)`: repeatedly color the vertices of the graph with random orderings of the vertices.
 
-**Note**: See `SimpleGraphAlgorithms` for more coloring functions.
+**Note**: See [`SimpleGraphAlgorithms`](https://github.com/scheinerman/SimpleGraphAlgorithms.jl) 
+for more coloring functions.
 
