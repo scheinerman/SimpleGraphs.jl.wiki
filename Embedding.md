@@ -43,6 +43,6 @@ The following functions affect how the graph is drawn in `DrawSimpleGraphs`:
 These are marginally supported functions for output of the graph's embedding for use by other applications.
 
 + `graffle(G,file_name,radius)`: output a file to be opened by OmniGraffle.
-+ `geogebra(G,file_name): output a Geogebra script file to draw this graph. 
++ `geogebra(G,file_name)`: output a Geogebra script file to draw this graph. 
 
 
