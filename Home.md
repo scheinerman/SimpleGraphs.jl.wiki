@@ -11,7 +11,7 @@ The `SimpleGraphs` module defines two data types for working with graphs:
   vertex `v`. There may also be a directed edge in the opposite
   direction, `(v,u)`. Loops are permitted.
 
-At the time of this writing, this Wiki will focus exclusively on undirected graphs.
+At the time of this writing, this Wiki deals exclusively with undirected graphs.
 
 ## More Information
 
