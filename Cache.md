@@ -26,4 +26,4 @@ Dict{Symbol,Any} with 4 entries:
 + The `:components` entry in the cache is a `Partition` 
 (from our [`SimplePartitions`](https://github.com/scheinerman/SimplePartitions.jl) module). 
 It is nicely displayed because we previously invoked `using ShowSet`. 
-See: [ShowSet](https://github.com/scheinerman/ShowSet.jl)`. 
+See: [ShowSet](https://github.com/scheinerman/ShowSet.jl). 
