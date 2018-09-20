@@ -33,10 +33,12 @@ search: adjacency
 ## Associated Modules
 
 Additional graph theory functionality are provided in the following modules (which require separate installation):
-+ `DrawSimpleGraphs`: draw graphs on the screen using `Plots`.
-+ `SimpleGraphAlgorithms`: additional graph algorithms that typically rely on [integer] linear programming.
-+ `SimpleGraphRepresentations`: working with specialty classes of graphs such as permutation graphs, interval graphs, and so forth.
++ [`DrawSimpleGraphs`](https://github.com/scheinerman/DrawSimpleGraphs.jl): draw graphs on the screen using `Plots`.
++ [`SimpleGraphAlgorithms`](https://github.com/scheinerman/SimpleGraphAlgorithms.jl): 
+additional graph algorithms that typically rely on [integer] linear programming.
++ [`SimpleGraphRepresentations`](https://github.com/scheinerman/SimpleGraphRepresentations.jl): working with specialty classes of graphs such as permutation graphs, interval graphs, and so forth.
 
-Note that the `SimplePartitions` module is automatically included via the `REQUIRE` mechanism. 
+Note that the [`SimplePartitions`](https://github.com/scheinerman/SimplePartitions.jl)
+module is automatically included via the `REQUIRE` mechanism. 
 
 
