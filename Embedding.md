@@ -1,8 +1,9 @@
 # Embedding
 
-An embedding of a graph is an assignment of points in the plane to the vertices of the graph. To visualize a graph in its current embedding, see the `DrawSimpleGraphs` module or one of the **Exporting** functions.
+An embedding of a graph is an assignment of points in the plane to the vertices of the graph. To visualize a graph in its current embedding, see the [`DrawSimpleGraphs` module](https://github.com/scheinerman/DrawSimpleGraphs.jl) or one of the **Exporting** functions.
 
-A graph's embedding is part of the graph's data structure. See the **Cache** page of this Wiki.
+A graph's embedding is part of the graph's data structure. 
+See the [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache) page of this Wiki.
 
 ## Creating an Embedding
 
