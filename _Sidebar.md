@@ -11,7 +11,7 @@ This table of contents is under development. The items below should be links.
 * [Connectivity](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Connectivity)
 * [Cycle Related](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cycle-Related)
 * [Graph Coloring](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Graph-Coloring)
-* [Graph Matrices]
-* [Graph Polynomials]
-* [Embedding]
-* [Cache]
+* [Graph Matrices](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Graph-Matrices)
+* [Graph Polynomials](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Graph-Polynomials)
+* [Embedding](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Embedding)
+* [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache)
