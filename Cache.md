@@ -25,4 +25,5 @@ Dict{Symbol,Any} with 4 entries:
 + Computing a graph's diameter involves computing pairwise distances and connected components, hence these are saved in the cache. No `:diam` field is saved because the diameter is easily computed from the `:dist` dictionary.
 + The `:components` entry in the cache is a `Partition` 
 (from our [`SimplePartitions`](https://github.com/scheinerman/SimplePartitions.jl) module). 
-It is nicely displayed because we previously invoked `using [ShowSet](https://github.com/scheinerman/ShowSet.jl)`. 
+It is nicely displayed because we previously invoked `using ShowSet`. 
+See: [ShowSet](https://github.com/scheinerman/ShowSet.jl)`. 
