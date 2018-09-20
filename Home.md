@@ -15,7 +15,7 @@ At the time of this writing, this User's Guide deals exclusively with undirected
 
 ## More Information
 
-Function descriptions in this Wiki are terse. Use the Julia help function for more information. Type a `?` and then 
+Function descriptions in this User's Guide are terse. Use the Julia help function for more information. Type a `?` and then 
 the name of the function. For example:
 ```
 help?> adjacency
