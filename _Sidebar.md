@@ -1,7 +1,5 @@
 # Contents
 
-This table of contents is under development. The items below should be links.
-
 * [Home](https://github.com/scheinerman/SimpleGraphs.jl/wiki)
 * [Installation](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Installation)
 * [Creating Graphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Creating-Graphs)
