@@ -28,8 +28,8 @@ The following functions affect how the graph is drawn in `DrawSimpleGraphs`:
 + `get_vertex_size(G)`: returns the vertex drawing radius.
 + `set_line_color(G,color)`: specify the color for the vertex circles and edge line segments (default is "black").
 + `get_line_color(G)`: returns the line color.
-+ `set_fill_color(G,color)`: specify the color that fills in the vertex circles (default is "white").
-+ `get_fill_color(G)`: return the fill color.
++ `set_vertex_color(G,color)`: specify the color that fills in the vertex circles (default is "white").
++ `get_vertex_color(G)`: return the fill color.
 
 
 ## Embedding Related Functions
