@@ -24,6 +24,6 @@ See also `deg_hist`.
 <hr>
 
 + `twins(G,u,v)` returns `true` if vertices `u` and `v` are twins in `G`. The definition of *twin* is that 
-`G[u]-v == G[v] - u`. This is an equivalence relation.
+`G[u]-v == G[v]-u`. This is an equivalence relation.
 + `twins(G)` returns a partition of the vertex set of `G` into twin classes.
 
