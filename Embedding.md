@@ -45,5 +45,5 @@ These are marginally supported functions for output of the graph's embedding for
 
 + `graffle(G,file_name,radius)`: output a file to be opened by OmniGraffle.
 + `geogebra(G,file_name)`: output a Geogebra script file to draw this graph. 
-
++ `tikz_file(G,file_name)`: output Tikz code that can be imported into LaTeX.
 
