@@ -11,6 +11,7 @@ Note that `G.V` and `G.E` give direct access to the vertex and edge sets of the 
 
 + `has(G,v)`: is `v` a vertex of `G`?
 + `has(G,v,w)`: is `(v,w)` an edge of `G`? 
++ `get_edge(G,u,v)` returns either `(u,v)` or `(v,u)` depending on how the edge is represented in `G`'s data structure.
 + `adjacency(G)`: the adjacency matrix of `G`.
 
 <hr>
