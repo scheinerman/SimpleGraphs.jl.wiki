@@ -20,7 +20,7 @@ Use `H = deep_copy(G)` to make a new graph `H` identical to `G`.
 
 + `add!(G,v)` adds a vertex `v` to the graph.
 + `add!(G,v,w)` adds the edge `(v,w)` to the graph. 
-+ `add_edges!(G,edge_table)` adds a list of edges to the graph; `edge_table` is a two-column matrix. 
++ `add_edges!(G,edge_list)` adds a list of edges to the graph; `edge_list` is a `Set` or `Array` of 2-tuples.
 + `delete!(G,v)` deletes vertex `v` from the graph.
 + `delete!(G,v,w)` deletes the edge `(v,w)` from the graph.
 
