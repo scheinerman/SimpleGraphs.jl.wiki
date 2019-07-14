@@ -21,5 +21,22 @@ Loops are permitted by default and `add!(D,v,v)` will place a loop at vertex `v`
 + `loops(D)` returns a list of loops (if any) as a list of the vertices where a loop is present.
 + `remove_loops!(D)` removes all loops from `D`.
 
-## 
+## Neighbors and degrees
+
+For a vertex `v` of a digraph `D` we have the following:
++ `in_neighbors(D,v)` is a list of vertices that have a directed edge pointing into `v`.
++ `out_neighbors(D,v)` is a list of vertices that have a directed edge emanating from `v.
++ `in_deg(D,v)` is the in-degree of `v`.
++ `out_deg(D,v)` is the out-degree of `v`.
++ `dual_deg(D,v)` is a 2-tuple of the in- and out-degrees.
++ `deg(D,v)` is the sum of the in- and out-degrees of `v`.
+
+## Standard digraphs
+
++ `DirectedPath(n)` creates an `n`-vertex directed path.
++ `DirectedCycle(n)` creates an `n`-vertex directed cycle.
++ `DirectedComplete(n)` creates an `n` vertex graph with all possible edges (including loops). To prevent the inclusion of loops, use `DirectedComplete(n,false)`.
++ `RandomDigraph(n,p)` creates an Erdos-Renyi style random digraph with no loops (with `p=0.5` by default). Use `RandomDigraph(n,p,true)` to allow the creation of loops (each with probability `p`).
++ `RandomTournament(n)` creates a random digraph with `n` vertices and `n*(n-1)/2` edges. For distinct vertices `u` and `v`, the edge is `(u,v)` of `(v,u)`, each with probability 1/2. 
++ `TorusDigraph(n,m)` creates an `n`-by-`m` torus digraph (Cartesian product of a directed `n`-cycle with a directed `m`-cycle). 
 
