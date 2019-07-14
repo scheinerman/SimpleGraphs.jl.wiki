@@ -13,3 +13,4 @@
 * [Graph Polynomials](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Graph-Polynomials)
 * [Embedding](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Embedding)
 * [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache)
+* [Directed Graphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Directed-Graphs)
