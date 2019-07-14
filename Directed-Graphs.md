@@ -40,3 +40,22 @@ For a vertex `v` of a digraph `D` we have the following:
 + `RandomTournament(n)` creates a random digraph with `n` vertices and `n*(n-1)/2` edges. For distinct vertices `u` and `v`, the edge is `(u,v)` of `(v,u)`, each with probability 1/2. 
 + `TorusDigraph(n,m)` creates an `n`-by-`m` torus digraph (Cartesian product of a directed `n`-cycle with a directed `m`-cycle). 
 
+
+## Connection
+
++ `find_path(D,u,v)` finds a shortest directed path from `u` to `v`.
++ `is_strongly_connected(D)` determines if `D` is strongly connected. 
++ `diam(D)` returns the diameter of `D` (maximum distance between vertices).
+
+## Matrices
++ `adjacency(D)` returns the adjacency matrix.
++ `incidence(D)` returns the (signed) incidence matrix.
++ `dist_matrix(D)` returns a matrix of the inter-vertex directed distances.
+
+## Euler/Hamiltonian
+
++ `euler(D,u,v)` determines if there is a directed Euler trail in `D` starting at `u` and ending at `v`.
+
+
+
+
