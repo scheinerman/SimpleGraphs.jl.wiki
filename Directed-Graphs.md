@@ -54,7 +54,9 @@ For a vertex `v` of a digraph `D` we have the following:
 
 ## Euler/Hamiltonian
 
-+ `euler(D,u,v)` determines if there is a directed Euler trail in `D` starting at `u` and ending at `v`.
++ `euler(D,u,v)` returns a directed Euler trail in `D` starting at `u` and ending at `v`.
++ `euler(D)` returns a directed Euler tour of `D`.
++ `hamiltonian_cycle(D)` returns a Hamiltonian cycle of `D`.
 
 
 
