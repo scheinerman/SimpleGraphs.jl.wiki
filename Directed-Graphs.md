@@ -4,7 +4,7 @@ The `SimpleGraphs` module contains modest support for directed graphs. A `Simple
 
 This page gives an overview of the functions for dealing with directed graphs. One may also look in the `src` directory at files that begin `d_` for additional insights.
 
-A directed graph can be converted to an ordinary simple graph like this: `G = simplify(D)`. The vertices of `G` are the same as those in `D`. There is an edges between two vertices of `G` if there is either directed edge is present between them in `D`. Loops are not carried over to `G.
+A directed graph can be converted to an ordinary simple graph like this: `G = simplify(D)`. The vertices of `G` are the same as those in `D`. There is an edges between two vertices of `G` if there is either directed edge is present between them in `D`. Loops are not carried over to `G`.
 
 ## Vertices and edges
 
