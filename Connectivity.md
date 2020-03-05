@@ -6,6 +6,7 @@
 + `num_components(G)`: number of connected components.
 + `components(G)`: partition the vertex set of `G` into its connected components. Returns a `Partition` (see the `SimplePartitions` module).
 + `spanning_forest(G)`: returns a maximal spanning forest of the graph.
++ `random_spanning_forest(G)`: also returns a maximal spanning forest, but may be different each time called.
 
 ## Distance
 
