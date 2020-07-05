@@ -14,3 +14,4 @@
 * [Embedding](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Embedding)
 * [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache)
 * [Directed Graphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Directed-Graphs)
+* [Hypergraphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Hypergraphs)
