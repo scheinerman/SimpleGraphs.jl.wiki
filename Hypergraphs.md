@@ -86,6 +86,10 @@ is an edge.
 * The function `is_uniform(H)` determines if `H` is a *uniform*
 hypergraph. That is, if all edges have the same size.
 
+* `incidence(A)` returns an `n`-by-`m` incidence matrix of `A`. The rows correspond to the vertices and the columns
+to the edges. There is a `1` in position `i,j` precisely when vertex `i` is an element of edge `j`. Other 
+entries are `0`.
+
 
 ## Conversion to/from a `SimpleGraph`
 
