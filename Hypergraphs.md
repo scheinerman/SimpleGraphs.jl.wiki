@@ -1,4 +1,4 @@
-Hypergraphs
+# Hypergraphs
 
 A *hypergraph* is a pair `H=(V,E)` where `V` is a (finite) set and `E`
 is a set of subsets of `V`.
