@@ -1,0 +1,98 @@
+Hypergraphs
+
+A *hypergraph* is a pair `H=(V,E)` where `V` is a (finite) set and `E`
+is a set of subsets of `V`.
+
+## Basic Operations
+
+#### Creating
+
+Create a new hypergraph with `H = SimpleHypergraph{T}()` where `T`
+is the datatype of the vertices.
+
+**Warning**: Do not use `SimpleHypergraph{Any}` because a
+`Set` of objects also matches `Any`; there would be no clear way
+to distinguish vertices from edges.
+
+The convenience function `IntHypergraph()` is a synonym for `SimpleHypergraph{Int}()`. Also: `IntHypergraph(n)` creates a new
+`SimpleHypergraph{Int}` with vertex set `{1,2,...,n}` and no edges.
+
+Similarly, `StringHypergraph()` is a synonym for
+`SimpleHypergraph{String}()`.
+
+#### Adding
+
+* To add a vertex to a hypergraph use `add!(H,v)` where the type of `v`
+needs to be of the appropriate type.
+
+* Edges are sets of vertices and they are added by `add!(H,e)` where `e`
+is either a `Set` or a one-dimensional array of elements of the
+appropriate type. Note that if some elements of `e` are not already
+vertices of `H` they are added to `H`'s vertex set.
+
+* An edge with at least two elements may also be added by listing
+its vertices as arguments. The following are all equivalent:
+```
+add!(H,Set(1:3))
+add!(H,[1,2,3])
+add!(H,1,2,3)
+```
+
+
+
+These functions return `true` if successful in adding a new elementsto the hypergraph and `false` if the vertex/edge already exists.
+
+#### Deleting
+
+* To delete a vertex from a hypergraph use `delete!(H,v)` where `v`
+must be of the appropriate type. When a vertex is deleted, so are
+all edges that contain it.
+
+* To delete an edge from a hypergraph use `delete!(H,e)` where `e`
+is a `Set` or a one-dimensional array of elements of the appropriate
+type. One may also specify `e` by a list of arguments.
+The following are all equivalent:
+```
+delete!(H,Set(1:3))
+delete!(H,[1,2,3])
+delete!(H,1,2,3)
+```
+
+
+#### Querying
+
+* Use `NE(H)` and `NV(H)` to determine the number vertices and edges,
+respectively, in `H`.
+
+* The functions `vlist(H)` and `elist(H)` return the vertices and edges,
+respectively, as lists (one-dimensional arrays).
+
+* Use `vertex_type(H)` to check the datatype of the vertices.
+
+* For a vertex `v`, use `H[v]` to return the set of edges that contain `v`.
+
+* Use `deg(H,v)` to determine the number of edges that contain `v`, i.e.,
+its degree.
+
+* Use `has(H,v)` or `has(H,e)` to determine if `H` contains vertex `v`
+or edge `e`, respectively. For edge queries, `e` is a set, a list, or
+a sequence of two or more arguments. **Warning**: The following are not the same: `has(G,1)` and `has(G,[1])`.
+The first checks if `1` is a vertex and the second checkes if `{1}`
+is an edge.
+
+* The function `is_uniform(H)` determines if `H` is a *uniform*
+hypergraph. That is, if all edges have the same size.
+
+
+## Conversion to/from a `SimpleGraph`
+
+Use `G = SimpleGraph(H)` to convert `H` to a `SimpleGraph`. The vertex
+set of `G` is the same as the vertex set of `H`. Two vertices of `G`
+are adjacent if and only if they are elements of a common edge of `H`.
+In other words, each edge of `H` becomes a clique of `G`.
+
+Note that a `SimpleGraph` does not contain loops; singleton edges of
+`H` make no contribution to the edge set of `G`.
+
+Conversely, if `G` is a `SimpleGraph`, then use `SimpleHypergraph(G)`
+to convert to a hypergraph. 
