@@ -5,10 +5,14 @@ is a set of subsets of `V`.
 
 ## Basic Operations
 
-#### Creating
+### Creating
 
 Create a new hypergraph with `H = SimpleHypergraph{T}()` where `T`
 is the datatype of the vertices.
+
+Given an `n`-by-`m` matrix `A`, use `SimpleHypergraph(A)` to create a
+hypergraph with vertex set `{1,2,...,n}` with edges determined by the 
+nonzero entries in the columns of `A`. This acts like an inverse operation to `incidence`.
 
 **Warning**: Do not use `SimpleHypergraph{Any}` because a
 `Set` of objects also matches `Any`; there would be no clear way
@@ -17,10 +21,9 @@ to distinguish vertices from edges.
 The convenience function `IntHypergraph()` is a synonym for `SimpleHypergraph{Int}()`. Also: `IntHypergraph(n)` creates a new
 `SimpleHypergraph{Int}` with vertex set `{1,2,...,n}` and no edges.
 
-Similarly, `StringHypergraph()` is a synonym for
-`SimpleHypergraph{String}()`.
+Similarly, `StringHypergraph()` is a synonym for `SimpleHypergraph{String}()`.
 
-#### Adding
+### Adding
 
 * To add a vertex to a hypergraph use `add!(H,v)` where the type of `v`
 needs to be of the appropriate type.
@@ -42,7 +45,7 @@ add!(H,1,2,3)
 
 These functions return `true` if successful in adding a new elementsto the hypergraph and `false` if the vertex/edge already exists.
 
-#### Deleting
+### Deleting
 
 * To delete a vertex from a hypergraph use `delete!(H,v)` where `v`
 must be of the appropriate type. When a vertex is deleted, so are
@@ -59,7 +62,7 @@ delete!(H,1,2,3)
 ```
 
 
-#### Querying
+### Querying
 
 * Use `NE(H)` and `NV(H)` to determine the number vertices and edges,
 respectively, in `H`.
