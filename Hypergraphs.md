@@ -23,6 +23,17 @@ The convenience function `IntHypergraph()` is a synonym for `SimpleHypergraph{In
 
 Similarly, `StringHypergraph()` is a synonym for `SimpleHypergraph{String}()`.
 
+The function `CompleteHypergraph(n,k)` creates a hypergraph with vertex set `{1,2,...,n}` whose edges
+are all `k`-element subsets of the vertex set.
+
+#### Example
+
+The points and lines of a finite projective plane are a natural example of a hypergraph. Using the `BalancedIncompleteBlockDesigns`
+module, we can create such a hypergraph for a plane of prime order like this:
+```
+SimpleHypergraph(prime_plane(n))
+```
+
 ### Adding
 
 * To add a vertex to a hypergraph use `add!(H,v)` where the type of `v`
