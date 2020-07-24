@@ -4,7 +4,7 @@
 
 The `SimpleGraphs` module defines three data types:
 
-+ A robustly supported `SimpleGraph` type that represents *undirected* graphs without loops
++ A robust `SimpleGraph` type that represents *undirected* graphs without loops
   or multiple edges.
 + A modest `SimpleDigraph` type that represents *directed* graphs in which there
   may be at most one directed edge `(u,v)` from a vertex `u` to a
