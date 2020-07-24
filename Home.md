@@ -39,7 +39,6 @@ Additional graph theory functionality are provided in the following modules (whi
 additional graph algorithms that typically rely on [integer] linear programming.
 + [`SimpleGraphRepresentations`](https://github.com/scheinerman/SimpleGraphRepresentations.jl): working with specialty classes of graphs such as permutation graphs, interval graphs, and so forth.
 
-Note that the [`SimplePartitions`](https://github.com/scheinerman/SimplePartitions.jl)
-module is automatically included via the `REQUIRE` mechanism. 
+See also [`SimplePartitions`](https://github.com/scheinerman/SimplePartitions.jl).
 
 
