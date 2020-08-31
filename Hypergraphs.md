@@ -106,7 +106,7 @@ to the edges. There is a `1` in position `i,j` precisely when vertex `i` is an e
 
 ## Conversion to/from a `SimpleGraph`
 
-Use `G = SimpleGraph(H)` to convert `H` to a `SimpleGraph`. The vertex
+Use `G = SimpleGraph(H)` or `simplify(H)` to convert `H` to a `SimpleGraph`. The vertex
 set of `G` is the same as the vertex set of `H`. Two vertices of `G`
 are adjacent if and only if they are elements of a common edge of `H`.
 In other words, each edge of `H` becomes a clique of `G`.
