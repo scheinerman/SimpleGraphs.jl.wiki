@@ -26,6 +26,9 @@ Similarly, `StringHypergraph()` is a synonym for `SimpleHypergraph{String}()`.
 The function `CompleteHypergraph(n,k)` creates a hypergraph with vertex set `{1,2,...,n}` whose edges
 are all `k`-element subsets of the vertex set.
 
+In addition, `RandomHypergraph(n,k,p)` creates a random `k`-uniform hypergraph with `n` vertices. A given `k`-element 
+subset of `{1,2,...,n}` is an edge with probability `p` (independently).
+
 #### Example
 
 The points and lines of a finite projective plane are a natural example of a hypergraph. Using the `BalancedIncompleteBlockDesigns`
