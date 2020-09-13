@@ -30,9 +30,64 @@ the `RingList` of neighbors of `G`.
 Once a rotation system is attached to a graph, one can get the set of faces of graph using the `faces` function. Each 
 face is represented as a `RingList` of (directed) edges that bound the face. 
 
-The function `euler_char` returns the Euler characteristic of the embedding. 
+The function `euler_char` returns the Euler characteristic of the embedding. Note that the rotation system corresponds
+to a planar embedding exactly wnen the Euler characteristic is 2.
 
 ## Example
 
-In this example we consider a wheel graph with five vertices. This is a graph with a single vertex, `1`, adjacent to all five vertices 
-(`2`, `3`, `4`, `5`) of a four-cycle. 
+In this example we consider a wheel graph with five vertices. This is a graph consisting of a four-cycle (vertices 1,2,3,4) 
+and another vertex, 5, adjacent to all vertices on that cycle.
+
+ We begin by simply using the default rotation system:
+```julia
+julia> G = Wheel(5)
+Wheel graph with 5 vertices (n=5, m=8)
+
+julia> set_rot(G)
+
+julia> collect(faces(G))
+3-element Array{RingLists.RingList{Tuple{Int64,Int64}},1}:
+ [ (1, 2) → (2, 5) → (5, 1) → (1, 4) → (4, 5) → (5, 3) → (3, 4) → (4, 1) → (1, 2) ]
+ [ (1, 5) → (5, 4) → (4, 3) → (3, 2) → (2, 1) → (1, 5) ]
+ [ (2, 3) → (3, 5) → (5, 2) → (2, 3) ]
+
+julia> euler_char(G)
+0
+```
+
+Now let's attach a rotation system based on a planar embedding.
+```julia
+julia> using RingLists
+
+julia> d = Dict{Int,RingList{Int}}()
+Dict{Int64,RingList{Int64}}()
+
+julia> d[1] = RingList(2,5,4);
+
+julia> d[2] = RingList(1,3,5);
+
+julia> d[3] = RingList(2,4,5);
+
+julia> d[4] = RingList(1,5,3);
+
+julia> d[5] = RingList(1,2,3,4);
+
+julia> set_rot(G,d)Dict{Int64,RingList{Int64}}()
+```
+And now get the faces and Euler characteristic:
+```julia
+julia> collect(faces(G))
+5-element Array{RingList{Tuple{Int64,Int64}},1}:
+ [ (1, 2) → (2, 5) → (5, 1) → (1, 2) ]
+ [ (1, 4) → (4, 3) → (3, 2) → (2, 1) → (1, 4) ]
+ [ (3, 4) → (4, 5) → (5, 3) → (3, 4) ]
+ [ (2, 3) → (3, 5) → (5, 2) → (2, 3) ]
+ [ (1, 5) → (5, 4) → (4, 1) → (1, 5) ]
+
+julia> euler_char(G)
+2
+```
+
+
+
+
