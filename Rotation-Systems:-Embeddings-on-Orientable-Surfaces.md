@@ -88,6 +88,17 @@ julia> euler_char(G)
 2
 ```
 
+As noted, a face of a graph is represented as a `RingList` of pairs of vertices that are (directed) edges bounding the face. 
+To convert this to a list of vertices bounding the face, one may do this:
+```julia
+julia> F = first(faces(G))
+[ (1, 2) → (2, 5) → (5, 1) → (1, 2) ]
 
+julia> first.(F)
+3-element Array{Int64,1}:
+ 1
+ 2
+ 5
+```
 
 
