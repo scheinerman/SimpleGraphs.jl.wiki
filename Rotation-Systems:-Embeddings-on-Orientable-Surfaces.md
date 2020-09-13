@@ -9,4 +9,11 @@ neighbors. The rotation system of a graph is held in the graph's cache: `G.cache
 ## Attaching a rotation system to a graph
 
 The function `set_rot` is used to attach a rotation system to a graph. If `G` is a `SimpleGraph{T}` then 
-the rotation system is a `Dict{T,RingList{T}}`. Use `set_rot(G)` to attach a default 
+the rotation system is a `Dict{T,RingList{T}}`. Use `set_rot(G)` to attach a default rotation system or
+`set_rot(G,d)` to attach a rotation system `d` to the graph. 
+
+The function `check_rot(G,d)` may be used to check if `d` is a valid rotation system for the graph `G`.
+
+A random rotation system can be attached to a graph using `rand_rot(G)`. 
+
+The function `get_rot(G)` returns (a copy of) the rotation system associated with the graph.
