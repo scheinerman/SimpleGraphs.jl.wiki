@@ -6,6 +6,10 @@ Specifically, we associate with each vertex of a simple graph a circular orderin
 This is implemented in the `SimpleGraphs` module as a dictionary mapping vertices to a `RingList` of its 
 neighbors. The rotation system of a graph is held in the graph's cache: `G.cache[:RotationSystem]`.
 
+**Note**: The attached rotation system is separate from the `embed` function. We 
+hope to extend the `embed` function to create embeddings from the rotation system, but this 
+is not implemented at this time.
+
 ## Attaching 
 
 The function `set_rot` is used to attach a rotation system to a graph. If `G` is a `SimpleGraph{T}` then 
@@ -27,3 +31,8 @@ Once a rotation system is attached to a graph, one can get the set of faces of g
 face is represented as a `RingList` of (directed) edges that bound the face. 
 
 The function `euler_char` returns the Euler characteristic of the embedding. 
+
+## Example
+
+In this example we consider a wheel graph with five vertices. This is a graph with a single vertex, `1`, adjacent to all five vertices 
+(`2`, `3`, `4`, `5`) of a four-cycle. 
