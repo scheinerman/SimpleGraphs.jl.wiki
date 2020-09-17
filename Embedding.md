@@ -53,8 +53,8 @@ These are marginally supported functions for output of the graph's embedding for
 
 ## Examples
 
-The following images were formed by applying an embedding to a graph `G = Dodecahedron()` and then using the `draw` function 
-from the `DrawSimpleGraphs` module:
+The following images were formed by applying an embedding to a graph `G = Dodecahedron()` 
+followed by `draw(G)` (which requires the `DrawSimpleGraphs` module):
 
 ### Tutte embedding
 
