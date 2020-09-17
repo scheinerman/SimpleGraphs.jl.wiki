@@ -71,7 +71,8 @@ This is the result of `embed(G,:spring)`:
 
 ### Stress embedding
 
-This is the result of `embed(G,:stress)` (which is similar to `e
+This is the result of `embed(G,:stress)` (which is similar to `embed(G,:combined)` because
+if followed a spring embedding. 
 
 [[images/icos-stress.png]]
 
