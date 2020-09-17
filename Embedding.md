@@ -53,6 +53,6 @@ These are marginally supported functions for output of the graph's embedding for
 
 ## Examples
 
-
+[[images/icos-tutte.png]]
 
 
