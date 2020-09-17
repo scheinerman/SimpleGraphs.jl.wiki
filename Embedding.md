@@ -53,7 +53,20 @@ These are marginally supported functions for output of the graph's embedding for
 
 ## Examples
 
+The following images were formed by applying an embedding to a graph `G = Dodecahedron()` and then using the `draw` function 
+from the `DrawSimpleGraphs` module:
+
+### Tutte embedding
+
+Calling `G = Dodecahedron()` automatically gives `G` the `tutte` embedding using a specific 3-cycle as the outer face: 
+`embed(G, :tutte, outside = [1, 9, 2])`. Here is the result:
+
 [[images/icos-tutte.png]]
+
+### Spring embedding
+
+This is the result of `embed(G,:spring)`:
+
 [[images/icos-spring.png]]
 [[images/icos-stress.png]]
 [[images/icos-default.png]]
