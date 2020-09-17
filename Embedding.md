@@ -54,5 +54,7 @@ These are marginally supported functions for output of the graph's embedding for
 ## Examples
 
 [[images/icos-tutte.png]]
-
+[[images/icos-spring.png]]
+[[images/icos-stress.png]]
+[[images/icos-default.png]]
 
