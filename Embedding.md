@@ -15,6 +15,9 @@ See the [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache) page 
   + `:spectral`: coordinates based on eigenvectors for the 2nd and 3rd smallest eigenvalues.
   + `:stress`: attempt to place vertices so their geometric distance matches their graph-theoretic distance.
   + `:combined`: First do a `:spring` and then do a `:stress` embedding. Often gives attractive results.
+  + `:tutte`: Given a list of vertices of be placed at the corners of a regular convex polygon, embed the
+     other vertices at the center of mass of their neighbors. If no list is given, then use the graph's
+     rotation system and select a largest face for the outside vertices.
 + `embed(G,d)`: `d` is a dictionary mapping vertices to `[x,y]` vectors (one-dimensional arrays).
 
 ## Modification Functions
@@ -46,4 +49,9 @@ These are marginally supported functions for output of the graph's embedding for
 + `graffle(G,file_name,radius)`: output a file to be opened by OmniGraffle.
 + `geogebra(G,file_name)`: output a Geogebra script file to draw this graph. 
 + `tikz_file(G,file_name)`: output Tikz code that can be imported into LaTeX.
+
+## Examples
+
+
+
 
