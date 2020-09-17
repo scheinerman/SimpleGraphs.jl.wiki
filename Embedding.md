@@ -68,6 +68,16 @@ Calling `G = Dodecahedron()` automatically gives `G` the `tutte` embedding using
 This is the result of `embed(G,:spring)`:
 
 [[images/icos-spring.png]]
+
+### Stress embedding
+
+This is the result of `embed(G,:stress)` (which is similar to `e
+
 [[images/icos-stress.png]]
+
+### Default (circular) embedding
+
+This is the result of the base `embed(G)` which places all vertices around a circle:
+
 [[images/icos-default.png]]
 
