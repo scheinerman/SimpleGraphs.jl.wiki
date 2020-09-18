@@ -7,9 +7,6 @@ This is implemented in the `SimpleGraphs` module as a dictionary mapping vertice
 [`RingList`](https://github.com/scheinerman/RingLists.jl) of its 
 neighbors. The rotation system of a graph is held in the graph's cache: `G.cache[:RotationSystem]`.
 
-**Note**: The attached rotation system is separate from the `embed` function. We 
-hope to extend the `embed` function to create embeddings from the rotation system, but this 
-is not implemented at this time.
 
 ## Attaching 
 
