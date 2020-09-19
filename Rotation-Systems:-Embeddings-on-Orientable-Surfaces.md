@@ -37,7 +37,7 @@ face is represented as a `RingList` of (directed) edges that bound the face.
 The function `euler_char` returns the Euler characteristic of the embedding. Note that the rotation system corresponds
 to a planar embedding exactly wnen the Euler characteristic is 2.
 
-### Dual Graph
+### Dual graph
 
 Given a graph `G`, the function `dual(G)` returns a new graph whose vertices are the faces of `G` in which 
 two faces (vertices of the new graph) are adjacent if they share a common edge. The dual of `G` depends on 
