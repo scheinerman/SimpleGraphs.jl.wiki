@@ -33,7 +33,7 @@ subset of `{1,2,...,n}` is an edge with probability `p` (independently).
 
 The points and lines of a finite projective plane are a natural example of a hypergraph. Using the `BalancedIncompleteBlockDesigns`
 module, we can create such a hypergraph for a plane of prime order like this:
-```
+```julia
 SimpleHypergraph(prime_plane(n))
 ```
 
@@ -49,7 +49,7 @@ vertices of `H` they are added to `H`'s vertex set.
 
 * An edge with at least two elements may also be added by listing
 its vertices as arguments. The following are all equivalent:
-```
+```julia
 add!(H,Set(1:3))
 add!(H,[1,2,3])
 add!(H,1,2,3)
@@ -69,7 +69,7 @@ all edges that contain it.
 is a `Set` or a one-dimensional array of elements of the appropriate
 type. One may also specify `e` by a list of arguments.
 The following are all equivalent:
-```
+```julia
 delete!(H,Set(1:3))
 delete!(H,[1,2,3])
 delete!(H,1,2,3)
