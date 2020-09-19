@@ -15,12 +15,11 @@ julia> diam(G)
 julia> G.cache
 Dict{Symbol,Any} with 6 entries:
   :RotationSystem => Dict{Int64,RingLists.RingList{Int64}}(1=>[ 2 → 11 → 20 → 2…
-  :components     => Set(Set{Int64}[Set([18, 2, 16, 11, 7, 9, 10, 19, 17, 8, 6,…
+  :components     => {{1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20}}
   :name           => "Dodecahedron graph"
   :dist           => Dict((6, 9)=>3,(18, 3)=>3,(15, 17)=>2,(13, 9)=>3,(8, 9)=>1…
   :GraphEmbedding => Embedding of Dodecahedron graph (n=20, m=30)
   :num_components => 1
-
 ```
 
 #### Notes
