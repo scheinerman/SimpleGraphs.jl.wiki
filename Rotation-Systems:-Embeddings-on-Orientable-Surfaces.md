@@ -56,8 +56,7 @@ Changing a graph's embedding does not change its rotation system. Conversely, ch
 change its embedding.
 
 * To use the graph's embedding to change the rotation system use `embed_rot(G)`.
-* To use the graph's rotation system to change its embedding use `embed(G,:tutte)` or `embed(G,:tutte,outside=F)` where `F` is  
-  a list of vertices specifying the outside face.
+* To use the graph's rotation system to change its embedding use `embed(G,:tutte)` or `embed(G,:tutte,outside=F)` where `F` is a list of vertices specifying the outside face.
 
 
 
