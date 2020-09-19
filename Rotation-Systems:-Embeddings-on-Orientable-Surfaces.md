@@ -18,6 +18,12 @@ The function `check_rot(G,d)` may be used to check if `d` is a valid rotation sy
 
 A random rotation system can be attached to a graph using `rand_rot(G)`. 
 
+### Default rotation systems
+
+Some constructors automatically give their output graph a rotation system. These include the five Platonic graphs
+(`Tetrahedron`, `Octahedron`, `Icosahedron`, `Dodecahedron`, and `Cube(n)` for `n≤3`), 
+as well as `Cycle`, `Wheel`, and `Grid`.
+
 ## Accessing 
 
 The function `get_rot(G)` returns (a copy of) the rotation system associated with the graph. Use `get_rot(G,v)` to get
