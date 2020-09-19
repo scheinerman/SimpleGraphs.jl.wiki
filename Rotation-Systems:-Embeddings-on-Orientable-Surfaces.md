@@ -22,7 +22,7 @@ A random rotation system can be attached to a graph using `rand_rot(G)`.
 
 Some constructors automatically give their output graph a rotation system. These include the five Platonic graphs
 (`Tetrahedron`, `Octahedron`, `Icosahedron`, `Dodecahedron`, and `Cube(n)` for `n≤3`), 
-as well as `Cycle`, `Wheel`, `Buckyball`, and `Grid`.
+as well as `Path`, `Cycle`, `Wheel`, `Buckyball`, `Petersen`, and `Grid`.
 
 ## Accessing 
 
