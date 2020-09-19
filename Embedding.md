@@ -42,7 +42,7 @@ The following functions affect how the graph is drawn in `DrawSimpleGraphs`:
 + `getxy(G)`: return the dictionary mapping the vertices to `[x,y]` vectors. 
 + `edge_length(G,e)`: return the distance between the end points of edge `e`.
 
-## Output Functions
+## Exporting Functions
 
 These are marginally supported functions for output of the graph's embedding for use by other applications.
 
