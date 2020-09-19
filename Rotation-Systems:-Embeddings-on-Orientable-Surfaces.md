@@ -31,6 +31,26 @@ face is represented as a `RingList` of (directed) edges that bound the face.
 The function `euler_char` returns the Euler characteristic of the embedding. Note that the rotation system corresponds
 to a planar embedding exactly wnen the Euler characteristic is 2.
 
+### Dual Graph
+
+Given a graph `G`, the function `dual(G)` returns a new graph whose vertices are the faces of `G` in which 
+two faces (vertices of the new graph) are adjacent if they share a common edge. The dual of `G` depends on 
+its rotation system.
+```
+julia> G = Octahedron()
+Octahedron graph (n=6, m=12)
+
+julia> H = dual(Cube(3))
+Dual of Cube graph Q(3) (n=6, m=12)
+
+julia> char_poly(G)
+-16*x^3 - 12*x^4 + x^6
+
+julia> char_poly(H)
+-16*x^3 - 12*x^4 + x^6
+```
+
+
 ## Example
 
 In this example we consider a wheel graph with five vertices. This is a graph consisting of a four-cycle (vertices 1,2,3,4) 
