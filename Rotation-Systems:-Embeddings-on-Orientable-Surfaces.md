@@ -39,6 +39,24 @@ julia> euler_char(T)
 
 The function `get_rot(G)` returns (a copy of) the rotation system associated with the graph. Use `get_rot(G,v)` to get
 the `RingList` of neighbors of `G`. 
+```julia
+julia> using RingLists
+
+julia> G = Spindle()
+Moser Spindle (n=7, m=11)
+
+julia> set_rot(G)
+
+julia> get_rot(G)
+Dict{Int64,RingList{Int64}} with 7 entries:
+  7 => [ 4 → 5 → 6 → 4 ]
+  4 => [ 2 → 3 → 7 → 2 ]
+  2 => [ 1 → 3 → 4 → 1 ]
+  3 => [ 1 → 2 → 4 → 1 ]
+  5 => [ 1 → 6 → 7 → 1 ]
+  6 => [ 1 → 5 → 7 → 1 ]
+  1 => [ 2 → 3 → 5 → 6 → 2 ]
+```
 
 ## Faces
 
