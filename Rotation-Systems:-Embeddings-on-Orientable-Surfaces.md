@@ -50,6 +50,14 @@ julia> char_poly(H)
 -16*x^3 - 12*x^4 + x^6
 ```
 
+## Rotation System vs. Embedding
+
+Changing a graph's embedding does not change its rotation system. Conversely, changing a graph's rotation system does not 
+change its embedding.
+
+* To use the graph's embedding to change the rotation system use `embed_rot(G)`.
+* To use the graph's rotation system to change its embedding use `embed(G,:tutte)` or `embed(G,:tutte,outside=F)` where `F` is  
+a list of vertices specifying the outside face.
 
 
 
