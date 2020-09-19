@@ -2,9 +2,6 @@
 
 An embedding of a graph is an assignment of points in the plane to the vertices of the graph. To visualize a graph in its current embedding, see the [`DrawSimpleGraphs`](https://github.com/scheinerman/DrawSimpleGraphs.jl) module or one of the **Exporting** functions.
 
-A graph's embedding is part of the graph's data structure. 
-See the [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache) page of this Wiki.
-
 **Note**: A graph's embedding is independent of its rotation system. See [this entry](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Rotation-Systems:-Embeddings-on-Orientable-Surfaces#rotation-system-vs-embedding) for more detail.
 
 ## Creating an Embedding
