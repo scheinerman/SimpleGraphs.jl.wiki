@@ -36,7 +36,7 @@ to a planar embedding exactly wnen the Euler characteristic is 2.
 Given a graph `G`, the function `dual(G)` returns a new graph whose vertices are the faces of `G` in which 
 two faces (vertices of the new graph) are adjacent if they share a common edge. The dual of `G` depends on 
 its rotation system.
-```
+```julia
 julia> G = Octahedron()
 Octahedron graph (n=6, m=12)
 
@@ -49,6 +49,8 @@ julia> char_poly(G)
 julia> char_poly(H)
 -16*x^3 - 12*x^4 + x^6
 ```
+
+
 
 
 ## Example
