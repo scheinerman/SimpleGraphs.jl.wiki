@@ -18,7 +18,7 @@ An embedding of a graph is an assignment of points in the plane to the vertices 
   + `:tutte`: Given a list of vertices of be placed at the corners of a regular convex polygon, embed the
      other vertices at the center of mass of their neighbors. If no list is given, then use the graph's
      [rotation system](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Rotation-Systems:-Embeddings-on-Orientable-Surfaces) 
-     and select a largest face for the outside vertices.
+     and select a largest face for the outside vertices. See [the example](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Embedding#tutte-embedding).
 + `embed(G,d)`: `d` is a dictionary mapping vertices to `[x,y]` vectors (one-dimensional arrays).
 
 ## Modification Functions
