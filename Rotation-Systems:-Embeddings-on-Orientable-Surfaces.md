@@ -24,6 +24,17 @@ Some constructors automatically give their output graph a rotation system. These
 (`Tetrahedron`, `Octahedron`, `Icosahedron`, `Dodecahedron`, and `Cube(n)` for `n≤3`), 
 as well as `Path`, `Cycle`, `Wheel`, `Buckyball`, `Petersen`, and `Grid`.
 
+Some functions (such as `euler_char` or `faces`) requires the graph to have a rotation system. If the graph does not have a rotation system, a default one is assigned and an alert is issued.
+```julia
+julia> T = RandomTree(10)
+Random tree (n=10, m=9)
+
+julia> euler_char(T)
+[ Info: Giving this graph, Random tree (n=10, m=9), a default rotation system
+2
+```
+
+
 ## Accessing 
 
 The function `get_rot(G)` returns (a copy of) the rotation system associated with the graph. Use `get_rot(G,v)` to get
