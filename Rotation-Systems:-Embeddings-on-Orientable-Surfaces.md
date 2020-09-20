@@ -88,11 +88,12 @@ julia> collect(faces(G))
 ```
 Likewise, if the graph has no edges, `faces` cannot find any faces.
 ```julia
-julia> G = Complete(3)'
+julia> G = IntGraph(3)
 SimpleGraph{Int64} (n=3, m=0)
 
 julia> faces(G)
 Ø
+
 julia> G = Complete(0)
 Complete graph K(0) (n=0, m=0)
 
