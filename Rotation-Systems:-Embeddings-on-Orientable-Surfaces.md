@@ -133,6 +133,9 @@ julia> first(faces(G))
 However, to simplify matters a bit, the vertices of the dual of a graph are reduced to just a list of the vertices
 on that face boundary. So the face reported above becomes the vertex `[2, 6, 4]` of `dual(G)`:
 ```julia
+julia> H = dual(G)
+Dual of Octahedron graph (n=8, m=12)
+
 julia> [2,6,4] ∈ H.V
 true
 ```
@@ -158,7 +161,7 @@ and another vertex, 5, adjacent to all vertices on that cycle.
 julia> G = Wheel(5)
 Wheel graph with 5 vertices (n=5, m=8)
 
-julia> set_rot(G)
+julia> set_rot(G)   # this overwrites the rotation system automatically given to Wheel graphs with a default rotation system
 
 julia> collect(faces(G))
 3-element Array{RingLists.RingList{Tuple{Int64,Int64}},1}:
