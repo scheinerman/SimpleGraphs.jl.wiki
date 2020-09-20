@@ -122,6 +122,22 @@ julia> char_poly(H)
 -16*x^3 - 12*x^4 + x^6
 ```
 
+Faces, as returned by the `faces` function, are `RingList` objects containing a cyclic sequence of (directed) edges:
+```julia
+julia> G = Octahedron()
+Octahedron graph (n=6, m=12)
+
+julia> first(faces(G))
+[ (2, 6) → (6, 4) → (4, 2) → (2, 6) ]
+```
+However, to simplify matters a bit, the vertices of the dual of a graph are reduced to just a list of the vertices
+on that face boundary. So the face reported above becomes the vertex `[2, 6, 4]` of `dual(G)`:
+```julia
+julia> [2,6,4] ∈ H.V
+true
+```
+
+
 ## Rotation System vs. Embedding
 
 Changing a graph's embedding does not change its rotation system. Conversely, changing a graph's rotation system does not 
