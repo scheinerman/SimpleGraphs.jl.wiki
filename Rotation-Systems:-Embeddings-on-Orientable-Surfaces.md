@@ -161,7 +161,7 @@ and another vertex, 5, adjacent to all vertices on that cycle.
 julia> G = Wheel(5)
 Wheel graph with 5 vertices (n=5, m=8)
 
-julia> set_rot(G)   # this overwrites the rotation system automatically given to Wheel graphs with a default rotation system
+julia> set_rot(G)   # overwrite the automatic rotation system given to Wheel graphs with a default one
 
 julia> collect(faces(G))
 3-element Array{RingLists.RingList{Tuple{Int64,Int64}},1}:
