@@ -66,6 +66,42 @@ face is represented as a `RingList` of (directed) edges that bound the face.
 The function `euler_char` returns the Euler characteristic of the embedding. Note that the rotation system corresponds
 to a planar embedding exactly wnen the Euler characteristic is 2.
 
+### Connected graphs with at least one edge only
+
+The `faces` function will give an incorrect result if the graph is not connected. This is because there will be 
+a face that is not a 2-cell and not bounded by a cyclic list of (directed) edges. 
+
+```julia
+julia> G = Path(8);
+
+julia> delete!(G,4,5);
+
+julia> components(G)
+{{1,2,3,4},{5,6,7,8}}
+
+julia> set_rot(G)
+
+julia> collect(faces(G))
+2-element Array{RingList{Tuple{Int64,Int64}},1}:
+ [ (1, 2) → (2, 3) → (3, 4) → (4, 3) → (3, 2) → (2, 1) → (1, 2) ]
+ [ (5, 6) → (6, 7) → (7, 8) → (8, 7) → (7, 6) → (6, 5) → (5, 6) ]
+```
+Likewise, if the graph has no edges, `faces` cannot find any faces.
+```julia
+julia> G = Complete(3)'
+SimpleGraph{Int64} (n=3, m=0)
+
+julia> faces(G)
+Ø
+julia> G = Complete(0)
+Complete graph K(0) (n=0, m=0)
+
+julia> faces(G)
+Ø
+```
+
+
+
 ### Dual graph
 
 Given a graph `G`, the function `dual(G)` returns a new graph whose vertices are the faces of `G` in which 
