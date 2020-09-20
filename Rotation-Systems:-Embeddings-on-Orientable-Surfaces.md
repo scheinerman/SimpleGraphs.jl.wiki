@@ -69,7 +69,7 @@ to a planar embedding exactly wnen the Euler characteristic is 2.
 ### Connected graphs with at least one edge only
 
 The `faces` function will give an incorrect result if the graph is not connected. This is because there will be 
-a face that is not a 2-cell and not bounded by a cyclic list of (directed) edges. 
+a face that is not a 2-cell and therefore not bounded by a cyclic list of (directed) edges. 
 
 ```julia
 julia> G = Path(8);
