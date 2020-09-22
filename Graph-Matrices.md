@@ -11,3 +11,5 @@
 
 + `char_poly(G)`: characteristic polynomial of the adjacency matrix.
 + `eigvals(G)`: eigenvalues of the adjacency matrix. Also `eigvals(G,func)` where `func` is a matrix-valued function of `G` (e.g., `eigvals(G,laplace)`).
+
+The function `chromatic_polynomial` can be found in the [`SimpleGraphAlgorithms`](https://github.com/scheinerman/SimpleGraphAlgorithms.jl)  module.
