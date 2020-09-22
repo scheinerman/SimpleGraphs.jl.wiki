@@ -32,5 +32,6 @@ eigenvalue of the graph's Laplacian matrix. Various options are available.
 
 ## Vertex and Edge Connectivity
 
-The functions `connectivity` and `edge_connectivity` are available in the `SimpleGraphAlgorithms` module.
-
+The functions `connectivity` and `edge_connectivity` are available in the 
+[`SimpleGraphAlgorithms`](https://github.com/scheinerman/SimpleGraphAlgorithms.jl) 
+module.
