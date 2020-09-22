@@ -30,3 +30,7 @@ eigenvalue of the graph's Laplacian matrix. Various options are available.
 
 + `cross_edges(G,A,B)` returns the set of edges with one end in `A` and the other in `B`.
 
+## Vertex and Edge Connectivity
+
+The functions `connectivity` and `edge_connectivity` are available in the `SimpleGraphAlgorithms` module.
+
