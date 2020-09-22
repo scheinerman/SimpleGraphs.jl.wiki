@@ -5,6 +5,8 @@ An embedding of a graph is an assignment of points in the plane to the vertices 
 
 **Note**: A graph's embedding is independent of its rotation system. See [this entry](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Rotation-Systems:-Embeddings-on-Orientable-Surfaces#rotation-system-vs-embedding) for more detail.
 
+We hope to develop the [`SimplePlanarGraphs`](https://github.com/scheinerman/SimplePlanarGraphs.jl) module to 
+
 ## Creating an Embedding
 
 + `embed(G)` gives `G` the circular embedding.
