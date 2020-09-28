@@ -14,7 +14,7 @@ Given an `n`-by-`m` matrix `A`, use `SimpleHypergraph(A)` to create a
 hypergraph with vertex set `{1,2,...,n}` with edges determined by the 
 nonzero entries in the columns of `A`. This acts like an inverse operation to `incidence`.
 
-**Warning**: Do not use `SimpleHypergraph{Any}` because a
+> **Warning**: Do not use `SimpleHypergraph{Any}` because a
 `Set` of objects also matches `Any`; there would be no clear way
 to distinguish vertices from edges.
 

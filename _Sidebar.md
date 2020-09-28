@@ -12,7 +12,7 @@
 * [Graph Matrices](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Graph-Matrices)
 * [Graph Polynomials](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Graph-Polynomials)
 * [Embedding and Drawing](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Embedding)
-* [Rotation Systems](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Rotation-Systems:-Embeddings-on-Orientable-Surfaces)
+* [Rotation Systems](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Rotation-Systems)
 * [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache)
 * [Directed Graphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Directed-Graphs)
 * [Hypergraphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Hypergraphs)

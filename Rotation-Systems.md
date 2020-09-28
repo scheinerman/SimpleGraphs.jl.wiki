@@ -1,4 +1,4 @@
-# Rotation Systems
+# Rotation Systems (Combinatorial Embeddings)
 
 A _rotation system_ is a combinatorial representation of an embedding of a graph on a surface.
 Specifically, we associate with each vertex of a simple graph a circular ordering of its neighbors.

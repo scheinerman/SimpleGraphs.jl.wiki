@@ -5,7 +5,7 @@
 + `vlist(G)`: list containing the vertices.
 + `elist(G)`: list containing the edges.
 
-Note that `G.V` and `G.E` give direct access to the vertex and edge sets of the graph. Look but don't touch.
+Note that `G.V` and `G.E` give direct access to the vertex and edge sets of the graph. **Look but don't touch.**
 
 <hr>
 
