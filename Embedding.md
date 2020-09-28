@@ -1,7 +1,9 @@
-# Embedding
+# Embedding and Drawing
 
-An embedding of a graph is an assignment of points in the plane to the vertices of the graph. To visualize a graph in its current embedding, see the [`DrawSimpleGraphs`](https://github.com/scheinerman/DrawSimpleGraphs.jl) module or one of the 
-[exporting functions](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Embedding#exporting-functions).
+An *embedding* of a graph is an assignment of points in the plane to the vertices of the graph. 
+
+>To visualize a graph in its current embedding, see the [`DrawSimpleGraphs`](https://github.com/scheinerman/DrawSimpleGraphs.jl) module or one of the 
+>[exporting functions](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Embedding#exporting-functions).
 
 **Note**: A graph's embedding is independent of its rotation system. See [this entry](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Rotation-Systems:-Embeddings-on-Orientable-Surfaces#rotation-system-vs-embedding) for more detail.
 
@@ -32,16 +34,14 @@ The following functions affect how the graph is drawn in `DrawSimpleGraphs`:
 
 + `set_vertex_size(G,r)`: specify the radius of the circle we draw to represent a vertex (default is 6).
 + `get_vertex_size(G)`: returns the vertex drawing radius.
-+ `set_line_color(G,color)`: specify the color for the vertex circles and edge line segments (default is "black").
++ `set_line_color(G,color)`: specify the color for the vertex circles and edge line segments (default is `:black`).
 + `get_line_color(G)`: returns the line color.
-+ `set_vertex_color(G,color)`: specify the color that fills in the vertex circles (default is "white").
-+ `get_vertex_color(G)`: return the fill color.
++ `set_vertex_color(G,v,color)`: specify the fill color for vertex `v` (default is `:white`).
++ `get_vertex_color(G,v)`: return the fill color.
 
 
 ## Embedding Related Functions
 
-+ `has_embedding(G)`: check if the graph has been given an embedding.
-+ `remove_embedding(G)`: removed the graph's embedding from its internal data structure.
 + `getxy(G)`: return the dictionary mapping the vertices to `[x,y]` vectors. 
 + `edge_length(G,e)`: return the distance between the end points of edge `e`.
 
@@ -50,7 +50,6 @@ The following functions affect how the graph is drawn in `DrawSimpleGraphs`:
 These are marginally supported functions for output of the graph's embedding for use by other applications.
 
 + `graffle(G,file_name,radius)`: output a file to be opened by OmniGraffle.
-+ `geogebra(G,file_name)`: output a Geogebra script file to draw this graph. 
 + `tikz_file(G,file_name)`: output Tikz code that can be imported into LaTeX.
 
 ## Examples
