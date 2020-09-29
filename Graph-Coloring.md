@@ -32,7 +32,6 @@ julia> colorize(G,c)
 
 julia> draw(G)
 ```
-Yields this:
 
 [[images/icos_color.png]]
 
@@ -44,5 +43,5 @@ julia> bipartite_colorize(G)
 
 julia> draw(G)
 ```
-Yiels this:
+
 [[images/bw-cube.png]]
