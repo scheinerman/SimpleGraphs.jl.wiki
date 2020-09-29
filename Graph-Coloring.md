@@ -15,5 +15,22 @@ The output of `two_color`, `greedy_color`, `random_greedy_color`, and—from `Si
 is a dictionary mapping vertices to positive integers. We provide the `colorize` function that converts the integers to actual colors 
 and applies them to vertices.
 
-The `bipartition` function returns a partition of the vertex set of the graph into two independent sets (assuming the graph is
+The `bipartition` function returns a partition of the vertex set of the graph 
+into two independent sets (assuming the graph is
 bipartite). Use `bipartite_colorize` to color the vertices according to the bipartition.
+
+For example:
+```julia
+julia> using SimpleGraphs, SimpleGraphAlgorithms, DrawSimpleGraphs
+
+julia> G = Icosahedron()
+Icosahedron (n=12, m=30)
+
+julia> c = vertex_color(G,4);
+
+julia> colorize(G,c)
+
+julia> draw(G)
+```
+Yields this 
+[[images/icos_color.png]]
