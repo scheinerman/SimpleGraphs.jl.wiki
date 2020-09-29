@@ -32,5 +32,17 @@ julia> colorize(G,c)
 
 julia> draw(G)
 ```
-Yields this 
+Yields this:
+
 [[images/icos_color.png]]
+
+```julia
+julia> G = Cube(3)
+Cube(3) (n=8, m=12)
+
+julia> bipartite_colorize(G)
+
+julia> draw(G)
+```
+Yiels this:
+[[images/bw-cube.png]]
