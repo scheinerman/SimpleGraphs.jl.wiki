@@ -42,7 +42,8 @@ The following functions affect how the graph is drawn in `DrawSimpleGraphs`:
 
 ## Embedding Related Functions
 
-+ `getxy(G)`: return the dictionary mapping the vertices to `[x,y]` vectors. 
++ `hasxy(G)`: return `true` if an embedding has been given to this graph.
++ `getxy(G)`: return the dictionary mapping the vertices to `[x,y]` vectors. If there is no embedding, give the graph a default embedding.
 + `edge_length(G,e)`: return the distance between the end points of edge `e`.
 
 ## Exporting Functions
