@@ -16,6 +16,7 @@ The remainder of the functions on this page do not modify their arguments; they 
 + `trim(A,d=0)`: iteratively remove vertices of degree at most `d`.
 + `relabel(G)`: new graph isomorphic to `G` with vertices named `1,2,...,n`.
 + `relabel(G,d)`: new graph isomorphic to `G` with vertices relabeled by the dictionary `d`.
++ `subdivide(G)`: new graph formed by replacing every edge of `G` with a path of length two.
 
 ## Binary Operations
 
