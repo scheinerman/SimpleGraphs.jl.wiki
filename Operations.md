@@ -20,7 +20,7 @@ The remainder of the functions on this page do not modify their arguments; they 
 
 ## Binary Operations
 
-+ `disjoint_union(G,H)`: disjoint union of graphs `G` and `H`.
++ `disjoint_union(G,H)`: disjoint union of graphs `G` and `H`. This can also be written as `G+H` or `2G`. Note that `k*G` (where `k` is an integer) gives a graph that is isomorphic to `G+G+G+...+G` (with `k` terms).
 + `union(G,H)`: new graph whose vertex [resp. edge] set is the union of the vertex [resp. edge] sets of the two graphs.
 + `cartesian(G,H)`: Cartesian product.
 + `lex(G,H)` or `G[H]`: lexicographic product.
