@@ -18,7 +18,7 @@ This User's Guide deals primarily with undirected graphs.
 
 Function descriptions in this User's Guide are terse. Use the Julia help function for more information. Type a `?` and then 
 the name of the function. For example:
-```
+```julia
 help?> adjacency
 search: adjacency
 
