@@ -24,5 +24,5 @@ The remainder of the functions on this page do not modify their arguments; they 
 + `union(G,H)`: new graph whose vertex [resp. edge] set is the union of the vertex [resp. edge] sets of the two graphs.
 + `cartesian(G,H)`: Cartesian product.
 + `lex(G,H)` or `G[H]`: lexicographic product.
-+ `join(G,H)`: join of `G` and `H`.
++ `join(G,H)`: join of `G` and `H`. May also be invoked with `G ∨ H`.
 
