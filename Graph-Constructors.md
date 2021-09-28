@@ -38,7 +38,7 @@ The `SimpleGraph` module provides functions to create a wide variety of graphs.
 ## Random Graphs
 
 + `RandomGraph(n,p=0.5)`: Erdos-Renyi random graph.
-+ `RandomTree(n)`: random tree with `n` vertices.
++ `RandomTree(n)`: random tree with `n` vertices. See also `prufer_code` and `prufer_restore`.
 + `RandomRegular(n,d)`: random `d`-regular graph with `n` vertices.
 + `RandomSBM(...)`: random stochastic block model graph (various calling conventions).
 
