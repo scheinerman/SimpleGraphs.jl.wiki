@@ -6,6 +6,7 @@
 + `is_tree(G)`: determine if the graph is a tree.
 + `num_components(G)`: number of connected components.
 + `components(G)`: partition the vertex set of `G` into its connected components. Returns a `Partition` (see the `SimplePartitions` module).
++ `max_component(G)`: returns the vertex set of a largest (most vertices) component of `G`.
 + `spanning_forest(G)`: returns a maximal spanning forest of the graph.
 + `random_spanning_forest(G)`: also returns a maximal spanning forest, but may be different each time called.
 
