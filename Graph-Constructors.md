@@ -23,6 +23,7 @@ The `SimpleGraph` module provides functions to create a wide variety of graphs.
 + `Octahedron()`: 1-skeleton of an octahedron.
 + `Tetrahedron()`: Same as `Complete(4)`.
 + `Spindle()`: Moser's spindle graph.
++ `Golomb()`: Golomb's graph. 
 + `BuckyBall()`: molecular graph of Buckminsterfullerene (soccer ball).
 
 ## Combinatorial/Number Theory Graphs
