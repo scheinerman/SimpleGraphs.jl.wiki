@@ -24,6 +24,7 @@ The `SimpleGraph` module provides functions to create a wide variety of graphs.
 + `Tetrahedron()`: Same as `Complete(4)`.
 + `Spindle()`: Moser's spindle graph.
 + `Golomb()`: Golomb's graph. 
++ + Note: The function `is_unit_distance` determines if the (embedded) graph is a unit distance graph.
 + `BuckyBall()`: molecular graph of Buckminsterfullerene (soccer ball).
 
 ## Combinatorial/Number Theory Graphs
