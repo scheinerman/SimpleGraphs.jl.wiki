@@ -16,7 +16,8 @@ We hope to develop the [`SimplePlanarGraphs`](https://github.com/scheinerman/Sim
   + `:circular`: vertices arranged in a circle.
   + `:random`: vertices placed at random locations.
   + `:spring`: model edges as springs and vertices are repelling bodies.
-  + `:spectral`: coordinates based on eigenvectors for the 2nd and 3rd smallest eigenvalues.
+  + `:spectral`: coordinates based on eigenvectors for the 2nd and 3rd smallest eigenvalues of the Laplacian matrix.
+  + `:normalized_spectral`: coordinates based on eigenvectors for the 2nd and 3rd smallest eigenvalues of the normalized Laplacian matrix.
   + `:stress`: attempt to place vertices so their geometric distance matches their graph-theoretic distance.
   + `:combined`: First do a `:spring` and then do a `:stress` embedding. Often gives attractive results.
   + `:tutte`: Given a list of vertices of be placed at the corners of a regular convex polygon, embed the
