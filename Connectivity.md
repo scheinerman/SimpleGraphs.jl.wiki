@@ -9,6 +9,8 @@
 + `max_component(G)`: returns the vertex set of a largest (most vertices) component of `G`.
 + `spanning_forest(G)`: returns a maximal spanning forest of the graph.
 + `random_spanning_forest(G)`: also returns a maximal spanning forest, but may be different each time called.
++ `is_cut_vertex(G,v)`: determine if `v` is a cut vertex of `G`.
++ `is_cut_edge(G,v,w)`: determine if `{v,w}` is a cut edge of `G`. Also `is_cut_edge(G,e)`.
 
 ## Distance
 
