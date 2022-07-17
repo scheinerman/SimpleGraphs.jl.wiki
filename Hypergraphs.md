@@ -19,7 +19,7 @@ nonzero entries in the columns of `A`. This acts like an inverse operation to `i
 to distinguish vertices from edges.
 
 The convenience function `IntHypergraph()` is a synonym for `HyperGraph{Int}()`. Also: `IntHypergraph(n)` creates a new
-`SimpleHypergraph{Int}` with vertex set `{1,2,...,n}` and no edges.
+`HyperGraph{Int}` with vertex set `{1,2,...,n}` and no edges.
 
 Similarly, `StringHypergraph()` is a synonym for `HyperGraph{String}()`.
 
@@ -34,7 +34,7 @@ subset of `{1,2,...,n}` is an edge with probability `p` (independently).
 The points and lines of a finite projective plane are a natural example of a hypergraph. Using the `BalancedIncompleteBlockDesigns`
 module, we can create such a hypergraph for a plane of prime order like this:
 ```julia
-SimpleHypergraph(prime_plane(n))
+HyperGraph(prime_plane(n))
 ```
 
 ### Adding
