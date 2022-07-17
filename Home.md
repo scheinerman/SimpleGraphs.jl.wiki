@@ -1,14 +1,14 @@
 # `SimpleGraphs` User's Guide
 
-## ALERT! 
-### Significant changes in `SimpleGraphs` 0.8 and related packages
+## ALERT
+### Significant changes introduced in `SimpleGraphs` version 0.8
 
-The names `SimpleGraph`, `SimpleDigraph`, and `SimpleHypergraph` have changed!!! 
+The names `SimpleGraph`, `SimpleDigraph`, and `SimpleHypergraph` have changed.
 + Instead of `SimpleGraph`, use `UndirectedGraph` or `UG`.
 + Instead of `SimpleDigraph`, use `DirectedGraph` or `DG`.
-+ Instead of `SimpleHypergraph`, use `HyperGraph` or `HG`.
++ Instead of `SimpleHypergraph`, use `HyperGraph` or `HG`. Note the captialized G.
 
-These changes were made to help this `SimpleGraphs` module be interoperable with Julia's `Graph` module that now uses the name `SimpleGraph` (formerly `LightGraph`). 
+These changes were made to help this `SimpleGraphs` module be interoperable with Julia's [`Graph`](https://github.com/JuliaGraphs/Graphs.jl) module which now uses the name `SimpleGraph` (formerly `LightGraph`). 
 
 
 
@@ -19,15 +19,15 @@ These changes were made to help this `SimpleGraphs` module be interoperable with
 
 The `SimpleGraphs` module defines three data types:
 
-+ A robust `UndirectedGraph` type that represents *undirected* graphs without loops
-  or multiple edges.
-+ A modest `DirectedGraph` type that represents *directed* graphs in which there
++ `UndirectedGraph` type represents *undirected* graphs without loops
+  or multiple edges. This may be abbreviated `UG`.
++ `DirectedGraph` type  represents *directed* graphs in which there
   may be at most one directed edge `(u,v)` from a vertex `u` to a
-  vertex `v`. There may also be a directed edge in the opposite
+  vertex `v`. This may be abbreviated `DG`. There may also be a directed edge in the opposite
   direction, `(v,u)`. Loops are permitted.
-+ A modest `HyperGraph` type.
++ `HyperGraph` type for hypergraphs. This may be abbreviated `HG`.
 
-This User's Guide deals primarily with undirected graphs.
+This User's Guide deals primarily with undirected graphs. Our support for directed graphs is modest, and support for hypergraphs is quite minimal. 
 
 ## More Information
 
@@ -48,12 +48,20 @@ search: adjacency
 
 ## Associated Modules
 
-Additional graph theory functionality are provided in the following modules (which require separate installation):
+Additional graph theory functionality are provided in the following registered packages:
 + [`DrawSimpleGraphs`](https://github.com/scheinerman/DrawSimpleGraphs.jl): draw graphs on the screen using `Plots`.
 + [`SimpleGraphAlgorithms`](https://github.com/scheinerman/SimpleGraphAlgorithms.jl): 
 additional graph algorithms that typically rely on [integer] linear programming.
++ [`ImplicitGraphs`](https://github.com/scheinerman/ImplicitGraphs.jl.git): 
+deal with graphs in which the vertices and edges are implicitly defined by two functions: one that tests for vertex membership and one that returns a list of the (out) neighbors of a vertex.
 
 
-See also [`SimplePartitions`](https://github.com/scheinerman/SimplePartitions.jl).
+Users may also be interested in the following additional (and modestly maintained) graph theory modules available at my [Github site](https://github.com/scheinerman):
 
-
++ `SimplePlanarGraphs`
++ `SimpleGraphRepresentations`
++ `CoinRepresentations`
++ `WordGraphs`
++ `Mazes`
++ `SimplePosets`
++ `SimplePosetAlgorithms`
