@@ -1,5 +1,14 @@
 # `SimpleGraphs` User's Guide
 
+**ALERT**: Starting with version 0.8 the names `SimpleGraph`, `SimpleDigraph`, and `SimpleHypergraph` are changing!!! This documentation will need to be updated. 
++ Instead of `SimpleGraph`, use `UndirectedGraph` or `UG`.
++ Instead of `SimpleDigraph`, use `DirectedGraph` or `DG`.
++ Instead of `SimpleHypergraph`, use `HyperGraph` or `HG`.
+
+These changes were made to help this `SimpleGraphs` module be interoperable with Julia's `Graph` module that now uses the name `SimpleGraph` (formerly `LightGraph`). 
+
+<hr>
+
 
 
 The `SimpleGraphs` module defines three data types:
