@@ -7,21 +7,21 @@ is a set of subsets of `V`.
 
 ### Creating
 
-Create a new hypergraph with `H = SimpleHypergraph{T}()` where `T`
-is the datatype of the vertices.
+Create a new hypergraph with `H = HyperGraph{T}()` where `T`
+is the datatype of the vertices, or `HG{T}()`.
 
-Given an `n`-by-`m` matrix `A`, use `SimpleHypergraph(A)` to create a
+Given an `n`-by-`m` matrix `A`, use `HyperGraph(A)` to create a
 hypergraph with vertex set `{1,2,...,n}` with edges determined by the 
 nonzero entries in the columns of `A`. This acts like an inverse operation to `incidence`.
 
-> **Warning**: Do not use `SimpleHypergraph{Any}` because a
+> **Warning**: Do not use `HyperGraph{Any}` because a
 `Set` of objects also matches `Any`; there would be no clear way
 to distinguish vertices from edges.
 
-The convenience function `IntHypergraph()` is a synonym for `SimpleHypergraph{Int}()`. Also: `IntHypergraph(n)` creates a new
+The convenience function `IntHypergraph()` is a synonym for `HyperGraph{Int}()`. Also: `IntHypergraph(n)` creates a new
 `SimpleHypergraph{Int}` with vertex set `{1,2,...,n}` and no edges.
 
-Similarly, `StringHypergraph()` is a synonym for `SimpleHypergraph{String}()`.
+Similarly, `StringHypergraph()` is a synonym for `HyperGraph{String}()`.
 
 The function `CompleteHypergraph(n,k)` creates a hypergraph with vertex set `{1,2,...,n}` whose edges
 are all `k`-element subsets of the vertex set.
@@ -104,15 +104,15 @@ hypergraph. That is, if all edges have the same size.
 to the edges. There is a `1` in position `i,j` precisely when vertex `i` is an element of edge `j`. Other entries are `0`.
 
 
-## Conversion to/from a `SimpleGraph`
+## Conversion to/from an `UndirectedGraph`
 
-Use `G = SimpleGraph(H)` or `simplify(H)` to convert `H` to a `SimpleGraph`. The vertex
+Use `G = UndirectedGraph(H)` or `simplify(H)` to convert `H` to an `UndirectedGraph`. The vertex
 set of `G` is the same as the vertex set of `H`. Two vertices of `G`
 are adjacent if and only if they are elements of a common edge of `H`.
 In other words, each edge of `H` becomes a clique of `G`.
 
-Note that a `SimpleGraph` does not contain loops; singleton edges of
+Note that a `UndirectedGraph` does not contain loops; singleton edges of
 `H` make no contribution to the edge set of `G`.
 
-Conversely, if `G` is a `SimpleGraph`, then use `SimpleHypergraph(G)`
+Conversely, if `G` is a `UndirectedGraph`, then use `HyperGraph(G)` (or `HG(G)`)
 to convert to a hypergraph. 

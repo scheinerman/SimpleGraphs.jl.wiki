@@ -10,7 +10,7 @@ neighbors. The rotation system of a graph is held in the graph's cache: `G.cache
 
 ## Attaching 
 
-The function `set_rot` is used to attach a rotation system to a graph. If `G` is a `SimpleGraph{T}` then 
+The function `set_rot` is used to attach a rotation system to a graph. If `G` is an `UndirectedGraph{T}` then 
 the rotation system is a `Dict{T,RingList{T}}`. Use `set_rot(G)` to attach a default rotation system or
 `set_rot(G,d)` to attach a rotation system `d` to the graph. 
 

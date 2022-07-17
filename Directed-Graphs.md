@@ -1,6 +1,6 @@
 # Directed Graphs
 
-The `SimpleGraphs` module contains modest support for directed graphs. A `SimpleDigraph` contains directed edges. There can be at most one edge from a vertex `v` to a vertex `w`; it is possible for there to be a pair of antiparallel edges between two vertices. By default a `SimpleDigraph` may have loops, but at most one loop per vertex. 
+The `SimpleGraphs` module contains modest support for directed graphs. A `DirectedGraph` (or `DG`) contains directed edges. There can be at most one edge from a vertex `v` to a vertex `w`; it is possible for there to be a pair of antiparallel edges between two vertices. By default a `DirectedGraph` may have loops, but at most one loop per vertex. 
 
 This page gives an overview of the functions for dealing with directed graphs. One may also look in the `src` directory at files that begin `d_` for additional insights.
 
@@ -8,7 +8,7 @@ A directed graph can be converted to an ordinary simple graph like this: `G = si
 
 ## Vertices and edges
 
-Create a new directed graph by `D = SimpleDigraph()` or `D = SimpleDigraph{T}()` where `T` is the vertex type (defaults to `Any`). Special cases of this include `IntDigraph()` (`Int` vertices) and `StringDigraph()` (`String` vertices). 
+Create a new directed graph by `D = DirectedGraph()` or `D = DirectedGraph{T}()` where `T` is the vertex type (defaults to `Any`). Special cases of this include `IntDigraph()` (`Int` vertices) and `StringDigraph()` (`String` vertices). 
 
 Vertices may be added with `add!(D,v)` and directed edges added with `add!(D,v,w)`. Conversely, vertices/edges may be deleted with `delete!`.
 

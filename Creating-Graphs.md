@@ -1,14 +1,21 @@
 # Creating Graphs
 
 ## New Graphs
-Create a new graph with `G = SimpleGraph()`. The vertices of this graph may be any Julia type.  
+Create a new graph with `G = UndirectedGraph()` or `G = UG()`. The vertices of this graph may be any Julia type.  
 
-A user may use `G = SimpleGraph{T}()` to create a graph in which vertices are of type `T`. Two special cases are provided:
-+ `IntGraph()` is equivalent to `SimpleGraph{Int}()`. One may also have `G = IntGraph(n)` which will create a
+<hr>
+
+**WARNING**: Problems may arise using vertices of `Any` type. It is better to specify 
+a specific type for the vertices.
+
+<hr>
+
+A user may use `G = UndirectedGraph{T}()` to create a graph in which vertices are of type `T`. Two special cases are provided:
++ `IntGraph()` is equivalent to `UndirectedGraph{Int}()`. One may also have `G = IntGraph(n)` which will create a
 graph whose vertex set is `{1,2,...,n}` (with no edges).
-+ `SimpleGraph(A)` (where `A` is an `n`-by-`n`, zero-one, hollow, symmetric matrix) creates a graph whose vertex 
++ `UndirectedGraph(A)` (where `A` is an `n`-by-`n`, zero-one, hollow, symmetric matrix) creates a graph whose vertex 
 set is `{1,2,...,n}` and whose adjacency matrix is `A`.
-+ `StringGraph()` is equivalent to `SimpleGraph{String}()`. 
++ `UndirectedGraph()` is equivalent to `UndirectedGraph{String}()`. 
 + `StringGraph(file_name)` builds a graph from data in a file. 
 
 ## Copying
@@ -31,7 +38,7 @@ Use `H = deep_copy(G)` to make a new graph `H` identical to `G`.
 Optionally, a graph can be given a name using the `name` function:
 ```julia
 julia> G = IntGraph(10)
-SimpleGraph{Int64} (n=10, m=0)
+UndirectedGraph{Int64} (n=10, m=0)
 
 julia> name(G,"Fred")
 
@@ -48,6 +55,6 @@ julia> add!(G,1,2)
 true
 
 julia> G
-SimpleGraph{Int64} (n=10, m=1)
+UndirectedGraph{Int64} (n=10, m=1)
 ```
 
