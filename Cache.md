@@ -5,7 +5,7 @@ Attached to every `UndirectedGraph` is a data structure, called the *cache*, hol
 Any modification to a graph completely erases the contents of its cache (because the results of any calculation are no longer valid for this graph). The function `cache_clear(G)` will also clear the cache. 
 
 Generally, the user will have no reason to access the cache directly, but it's simply a field in the `UndirectedGraph` type. For example:
-```julia
+```
 julia> G = Dodecahedron()
 Dodecahedron (n=20, m=30)
 
