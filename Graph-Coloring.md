@@ -20,7 +20,7 @@ into two independent sets (assuming the graph is
 bipartite). Use `bipartite_colorize` to color the vertices according to the bipartition.
 
 For example:
-```julia
+```
 julia> using SimpleGraphs, SimpleGraphAlgorithms, DrawSimpleGraphs
 
 julia> G = Icosahedron()
@@ -35,7 +35,7 @@ julia> draw(G)
 
 [[images/icos_color.png]]
 
-```julia
+```
 julia> G = Cube(3)
 Cube(3) (n=8, m=12)
 
