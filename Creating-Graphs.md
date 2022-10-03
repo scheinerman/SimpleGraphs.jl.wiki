@@ -36,7 +36,7 @@ Use `H = deep_copy(G)` to make a new graph `H` identical to `G`.
 ## Graph Name
 
 Optionally, a graph can be given a name using the `name` function:
-```julia
+```
 julia> G = IntGraph(10)
 UndirectedGraph{Int64} (n=10, m=0)
 
@@ -50,7 +50,7 @@ julia> name(G)
 ```
 
 **Note**: If the graph is modified, then it's name is erased.
-```julia 
+```
 julia> add!(G,1,2)
 true
 
