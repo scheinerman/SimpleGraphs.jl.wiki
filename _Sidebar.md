@@ -16,3 +16,4 @@
 * [Cache](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Cache)
 * [Directed Graphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Directed-Graphs)
 * [Hypergraphs](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Hypergraphs)
+* [Using this module with Julia's `Graphs` module](https://github.com/scheinerman/SimpleGraphs.jl/wiki/Interoperability-with-Julia's-Graphs-module)
