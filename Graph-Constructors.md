@@ -50,5 +50,6 @@ The `SimpleGraph` module provides functions to create a wide variety of graphs.
 + `Doyle()`: Doyle/Holt graph.
 + `Hoffman()`: Hoffman graph.
 + `HoffmanSingleton()`: Hoffman-Singleton graph.
++ `Tutte()`: Tutte graph (planar, 3-connected, 3-regular, non-Hamiltonian).
 
 
